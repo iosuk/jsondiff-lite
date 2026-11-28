@@ -1,0 +1,9 @@
+[project]
+name = "jsondiff-lite"
+version = "0.1.0"
+description = "Compare JSON documents and report structural differences with paths."
+authors = [{ name = "Janneke Kramer" }]
+requires-python = ">=3.10"
+
+[project.scripts]
+jsondiff = "src.jsondiff:main"
